@@ -1,2 +1,2 @@
-# shop-cat
-shop-cat : 고양이 강아지 쇼핑몰
+# test30
+test30 교육테스트
